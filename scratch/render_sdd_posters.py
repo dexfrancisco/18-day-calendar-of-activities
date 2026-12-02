@@ -7,7 +7,7 @@ import threading
 from PIL import Image
 import numpy as np
 
-BASE_DIR = r"c:\Users\CODEX\Desktop\18 day calendar of activity\18 day calendar of activity"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHROME_PATH = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 PORT = 9361
 ARTIFACTS_DIR = r"C:\Users\CODEX\.gemini\antigravity\brain\b7c2e81a-36ee-4a46-9056-c62523c3de30"
