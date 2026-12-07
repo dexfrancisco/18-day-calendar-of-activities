@@ -155,59 +155,29 @@ body {
             width: 2100px;
             display: flex;
             flex-direction: column;
-            gap: 26px;
+            align-items: center;
+            gap: 34px;
         }
         .hero-icon { width: 600px; height: 600px; }
         .stroke-day { font-size: 142px; }
         .stroke-date { font-size: 64px; }
-        .acts-block {
+        .middle-block {
             display: flex;
             flex-direction: column;
-            gap: 22px;
+            align-items: center;
+            text-align: center;
+            gap: 12px;
             width: 100%;
         }
-        .act-item {
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-        }
-        .act-header-row {
-            display: flex;
-            align-items: baseline;
-            gap: 18px;
-        }
-        .act-num {
-            font-size: 66px;
-            flex-shrink: 0;
-            width: 72px;
-        }
-        .act-desc {
-            font-size: 58px;
-            line-height: 1.16;
-            flex: 1;
-        }
-        .act-lead-row {
-            display: flex;
-            align-items: baseline;
-            gap: 18px;
-            margin-left: 88px;
-        }
-        .act-lead-lbl {
-            font-size: 44px;
-            flex-shrink: 0;
-        }
-        .act-lead-val {
-            font-size: 48px;
-            flex: 1;
-        }
+        .stroke-title { font-size: 96px; line-height: 1.16; }
         .bottom-block {
             display: flex;
             flex-direction: column;
-            gap: 14px;
+            gap: 18px;
             width: 100%;
         }
-        .detail-label-col { width: 400px; flex-shrink: 0; font-size: 50px; }
-        .detail-val-col { flex: 1; font-size: 54px; }
+        .detail-label-col { width: 510px; flex-shrink: 0; font-size: 54px; }
+        .detail-val-col { flex: 1; font-size: 56px; line-height: 1.22; }
         </style></head><body>
         <div class="safe-zone">
             <div class="top-row">
@@ -217,43 +187,18 @@ body {
                     <div class="stroke-date">DECEMBER 7, 2026 | MONDAY</div>
                 </div>
             </div>
-            <div class="acts-block">
-                
-            <div class="act-item">
-                <div class="act-header-row">
-                    <div class="stroke-num act-num">1.</div>
-                    <div class="stroke-act-desc act-desc">Leveling Session on GFAsT and the GeRL Tool: Province of Isabela – LGUs Edition</div>
-                </div>
-                <div class="act-lead-row">
-                    <span class="stroke-label act-lead-lbl">LEAD OFFICE:</span>
-                    <span class="stroke-val act-lead-val">GAD Office</span>
-                </div>
-            </div>
-            
-            <div class="act-item">
-                <div class="act-header-row">
-                    <div class="stroke-num act-num">2.</div>
-                    <div class="stroke-act-desc act-desc">Data-driven governance, sex-disaggregated data, monitoring dashboards, GERL and accountability tools.</div>
-                </div>
-                <div class="act-lead-row">
-                    <span class="stroke-label act-lead-lbl">LEAD OFFICE:</span>
-                    <span class="stroke-val act-lead-val">CPDO / GAD KMS Team</span>
-                </div>
-            </div>
-            
-            <div class="act-item">
-                <div class="act-header-row">
-                    <div class="stroke-num act-num">3.</div>
-                    <div class="stroke-act-desc act-desc">Display of Orange Exhibits</div>
-                </div>
-                <div class="act-lead-row">
-                    <span class="stroke-label act-lead-lbl">LEAD OFFICE:</span>
-                    <span class="stroke-val act-lead-val">GAD Office</span>
-                </div>
-            </div>
-            
+            <div class="middle-block">
+                <div class="stroke-title">Levelling Session on GFAsT and the GeRL Tool: Province of Isabela – LGUs Edition</div>
             </div>
             <div class="bottom-block">
+                <div class="detail-row">
+                    <div class="detail-label-col stroke-label">LEAD OFFICE:</div>
+                    <div class="detail-val-col stroke-val">GAD Office</div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label-col stroke-label">PARTICIPANTS:</div>
+                    <div class="detail-val-col stroke-val">MALES: 81 | FEMALES: 225 | TOTAL: 306</div>
+                </div>
                 <div class="detail-row">
                     <div class="detail-label-col stroke-label">PARTNERS:</div>
                     <div class="detail-val-col stroke-val">DILG, PCW, Province of Isabela GFPS, Cauayan City GFPS, IT Office, Planning Office, All Offices</div>
