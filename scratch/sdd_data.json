@@ -62,10 +62,15 @@
     }
   },
   "11-day-11": {
-    "1_2": {
-      "males": 170,
-      "females": 80,
-      "total": 250
+    "1": {
+      "males": 231,
+      "females": 21,
+      "total": 252
+    },
+    "2": {
+      "males": 231,
+      "females": 21,
+      "total": 252
     }
   }
 }
